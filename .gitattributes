@@ -1,0 +1,2 @@
+channel/*.manifest -text
+channel/*.pem text eol=lf
